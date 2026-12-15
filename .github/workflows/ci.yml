@@ -2,7 +2,7 @@ name: React CI - Artifacts and Job Outputs
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
   workflow_dispatch:
 
