@@ -27,12 +27,12 @@ Vite writes the production-ready static files into `dist/`.
 ## 2. Run the workflow on GitHub
 
 1. Create an empty repository on GitHub.
-2. Extract this project and push its contents to the repository's `main` branch.
+2. Extract this project and push its contents to the repository's `master` branch.
 3. Open the repository's **Actions** tab.
 4. Select **React CI - Artifacts and Job Outputs**.
 5. Open the latest workflow run and inspect each job and step.
 
-The workflow runs on pushes to `main`, pull requests, and manual `workflow_dispatch` runs.
+The workflow runs on pushes to `master`, pull requests, and manual `workflow_dispatch` runs.
 
 ## 3. Understand the job graph
 
